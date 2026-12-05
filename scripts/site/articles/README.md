@@ -1,6 +1,6 @@
 # Brief: how-to articles for coutume.app
 
-Coutume is a free habit tracker for iPhone (not out yet, "coming soon to the App Store"), by Wibeset, a small studio in Canada. Its site has a page of 40 habit ideas; each idea becomes a short how-to article, in English, French and Spanish. You write the content of some of them as Python data; a generator (not yours) turns the data into HTML pages.
+Coutume is a free habit tracker for iPhone (on the App Store since December 5, 2026), by Wibeset, a small studio in Canada. Its site has a page of 40 habit ideas; each idea becomes a short how-to article, in English, French and Spanish. You write the content of some of them as Python data; a generator (not yours) turns the data into HTML pages.
 
 ## Output
 

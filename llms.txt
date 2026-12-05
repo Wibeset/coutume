@@ -4,7 +4,7 @@
 
 Key facts:
 
-- Platform: iPhone only (not available on Android or the web). Coming soon to the App Store.
+- Platform: iPhone only (not available on Android or the web). Available on the App Store: https://apps.apple.com/app/id6838871906
 - Price: free, with no ads, no subscription and no account.
 - Habits: to build (a check, or a count toward a daily target) or to quit (days without, money saved, urges resisted).
 - Apple Health: read only, never written. Steps, exercise minutes, mindful minutes and water; the daily totals stay on the device and in the user's private iCloud.
@@ -18,6 +18,7 @@ Key facts:
 - [Home](https://coutume.app/): features and frequently asked questions
 - [Support](https://coutume.app/support/): contact, Health access, steps that don't match, undoing a slip, widgets, archiving
 - [Privacy policy](https://coutume.app/privacy/): what information the app handles
+- [What’s new](https://coutume.app/whats-new/): release notes, every version
 - [Streaks alternative](https://coutume.app/streaks-alternative/): the best alternatives to Streaks, the paid habit tracker for Apple devices
 - [Habitify alternative](https://coutume.app/habitify-alternative/): the best alternatives to Habitify, the habit tracker with free and paid plans
 - [Habitica alternative](https://coutume.app/habitica-alternative/): the best alternatives to Habitica, the habit tracker played as a role-playing game
@@ -84,6 +85,7 @@ Key facts:
 - [Accueil](https://coutume.app/fr/)
 - [Assistance](https://coutume.app/fr/assistance/)
 - [Politique de confidentialité](https://coutume.app/fr/confidentialite/)
+- [Nouveautés](https://coutume.app/fr/nouveautes/)
 - [Alternative à Streaks](https://coutume.app/fr/alternative-streaks/)
 - [Alternative à Habitify](https://coutume.app/fr/alternative-habitify/)
 - [Alternative à Habitica](https://coutume.app/fr/alternative-habitica/)
@@ -109,6 +111,7 @@ Key facts:
 - [Inicio](https://coutume.app/es/)
 - [Soporte](https://coutume.app/es/soporte/)
 - [Política de privacidad](https://coutume.app/es/privacidad/)
+- [Novedades](https://coutume.app/es/novedades/)
 - [Alternativa a Streaks](https://coutume.app/es/alternativa-streaks/)
 - [Alternativa a Habitify](https://coutume.app/es/alternativa-habitify/)
 - [Alternativa a Habitica](https://coutume.app/es/alternativa-habitica/)

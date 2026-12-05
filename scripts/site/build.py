@@ -21,6 +21,8 @@ ROOT = sys.argv[1]
 SITE = "https://coutume.app/"
 PUBLISHED = "2026-11-21"
 DATE = "2026-11-23"
+APP_ID = "6838871906"
+STORE = f"https://apps.apple.com/app/id{APP_ID}"
 LANGS = ("en", "fr", "es")
 PREFIX = {"en": "", "fr": "fr/", "es": "es/"}
 NAME = {"en": "English", "fr": "Français", "es": "Español"}
@@ -34,27 +36,29 @@ PRIVACY = {"en": "privacy/", "fr": "fr/confidentialite/", "es": "es/privacidad/"
 L10N = {
     "en": dict(skip="Skip to content", support="Support", privacy="Privacy", footer="Footer", crumbs="Breadcrumb",
                made=f'Made with <svg class="heart" viewBox="0 0 24 22" role="img" aria-label="love">{HEART}</svg> by <a href="https://wibeset.ca">Wibeset</a>. Developed in Canada.',
-               aside="Coutume on iPhone", cta="Coutume is coming soon to the App Store, for iPhone: free, with no account, no ads and no subscription.",
+               aside="Coutume on iPhone", cta=f'Coutume is <a href="{STORE}">available on the App Store</a>, for iPhone: free, with no account, no ads and no subscription.',
                related="Related guides", questions="Questions",
                q='See the <a href="{home}#faq-heading">frequently asked questions</a> or visit <a href="{support}">Support</a>.',
                why="Why it’s worth it", start="How to start", hard="When it gets hard", track="Track it in Coutume",
                more_ideas="More habit ideas", sources="Sources", all_ideas="All 40 habit ideas"),
     "fr": dict(skip="Aller au contenu", support="Assistance", privacy="Confidentialité", footer="Pied de page", crumbs="Fil d’Ariane",
                made=f'Fait avec <svg class="heart" viewBox="0 0 24 22" role="img" aria-label="amour">{HEART}</svg> par <a href="https://wibeset.ca">Wibeset</a>. Développé au Canada.',
-               aside="Coutume sur iPhone", cta="Coutume arrive bientôt sur l’App Store, pour iPhone : gratuite, sans compte, sans pub et sans abonnement.",
+               aside="Coutume sur iPhone", cta=f'Coutume est <a href="{STORE}">disponible sur l’App Store</a>, pour iPhone : gratuite, sans compte, sans pub et sans abonnement.',
                related="Guides liés", questions="Questions",
                q='Consulte les <a href="{home}#faq-heading">questions fréquentes</a> ou l’<a href="{support}">assistance</a>.',
                why="Pourquoi ça vaut la peine", start="Pour commencer", hard="Quand ça devient difficile", track="Le suivre dans Coutume",
                more_ideas="D’autres idées d’habitudes", sources="Sources", all_ideas="Les 40 idées d’habitudes"),
     "es": dict(skip="Saltar al contenido", support="Soporte", privacy="Privacidad", footer="Pie de página", crumbs="Ruta de navegación",
                made=f'Hecho con <svg class="heart" viewBox="0 0 24 22" role="img" aria-label="amor">{HEART}</svg> por <a href="https://wibeset.ca">Wibeset</a>. Desarrollado en Canadá.',
-               aside="Coutume en iPhone", cta="Coutume llega pronto a la App Store, para iPhone: gratis, sin cuenta, sin anuncios y sin suscripción.",
+               aside="Coutume en iPhone", cta=f'Coutume está <a href="{STORE}">disponible en la App Store</a>, para iPhone: gratis, sin cuenta, sin anuncios y sin suscripción.',
                related="Guías relacionadas", questions="Preguntas",
                q='Consulta las <a href="{home}#faq-heading">preguntas frecuentes</a> o visita el <a href="{support}">soporte</a>.',
                why="Por qué vale la pena", start="Cómo empezar", hard="Cuando se pone difícil", track="Síguelo en Coutume",
                more_ideas="Más ideas de hábitos", sources="Fuentes", all_ideas="Las 40 ideas de hábitos"),
 }
 GUIDES_LABEL = {"en": "Guides", "fr": "Guides", "es": "Guías"}
+NEWS = {"en": "whats-new/", "fr": "fr/nouveautes/", "es": "es/novedades/"}
+NEWS_LABEL = {"en": "What’s new", "fr": "Nouveautés", "es": "Novedades"}
 
 # ------------------------------------------------------------------ Spanish data
 SCREENS_ES = {
@@ -70,7 +74,7 @@ HOME_ES = dict(
     label="Coutume — Registro de hábitos para iPhone",
     h1='Mantén tus hábitos, <em class="swash">un día a la vez</em>.',
     intro="Los buenos por crear, los malos por dejar: un toque para anotar, y Salud cuenta tus pasos. Gratis, sin cuenta, sin anuncios y sin suscripción.",
-    store="Próximamente en la App Store", platform="iPhone, en español, inglés y francés",
+    store="Descargar en la App Store", platform="iPhone, en español, inglés y francés",
     screens=[
         ("today", "Toca un anillo y el día queda anotado.", "Los hábitos de tu día, cada uno con su anillo. Un hábito que se cuenta, como 8 vasos de agua, suma uno con cada toque; mantén pulsado el anillo para introducir un número o deshacer."),
         ("detail", "Salud cuenta tus pasos por ti.", "Los pasos, los minutos de ejercicio, la atención plena y el agua se anotan solos. Cada hábito guarda su racha y todo su historial."),
@@ -101,7 +105,7 @@ HOME_ES = dict(
          ("¿Qué lee Coutume de Salud?", "Solo lo que autorices: pasos, minutos de ejercicio, atención plena y agua. Coutume nunca escribe en Salud, y tus totales se quedan en tu iPhone y en tu iCloud."),
          ("¿Y si cambio de iPhone?", "Tus hábitos se sincronizan con tu iCloud y vuelven en tu nuevo iPhone, con todo su historial, sus niveles y sus logros."),
          ("¿Coutume está en español?", "Sí. La app está en español, en inglés y en francés, y sigue el idioma de tu iPhone."),
-         ("¿Coutume está en Android?", "No. Coutume llega pronto a iPhone, en español, inglés y francés.")],
+         ("¿Coutume está en Android?", "No. Coutume está disponible en iPhone, en español, inglés y francés.")],
 )
 
 
@@ -137,6 +141,7 @@ def head(lang, path, alts, title, desc, ld, extra=""):
   <link rel="alternate" hreflang="x-default" href="{SITE}{alts["en"]}">
   <meta name="color-scheme" content="dark">
   <meta name="theme-color" content="#0a0a0b">
+  <meta name="apple-itunes-app" content="app-id={APP_ID}">
   <link rel="icon" href="{pre}favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="{pre}assets/favicon-32x32.png">
   <link rel="icon" type="image/png" sizes="16x16" href="{pre}assets/favicon-16x16.png">
@@ -167,8 +172,10 @@ def head(lang, path, alts, title, desc, ld, extra=""):
 def footer(lang, path, alts, current=None, indent="  "):
     pre = depth_pre(path)
     t = L10N[lang]
-    items = [(pre + SUPPORT[lang], t["support"], current == "support", ""),
+    items = [(STORE, "App Store ↗", False, ""),
+             (pre + SUPPORT[lang], t["support"], current == "support", ""),
              (pre + PRIVACY[lang], t["privacy"], current == "privacy", ""),
+             (pre + NEWS[lang], NEWS_LABEL[lang], current == "news", ""),
              (pre + PREFIX[lang] + "#guides" if current != "home" else "#guides", GUIDES_LABEL[lang], False, "")]
     for l in LANGS:
         if l != lang and l in alts:
@@ -240,7 +247,8 @@ def site_nodes(lang):
     return [ORG_NODE,
             {"@type": "WebSite", "@id": SITE + "#website", "url": SITE, "name": "Coutume", "publisher": {"@id": SITE + "#organization"}},
             {"@type": "MobileApplication", "@id": SITE + "#app", "name": "Coutume", "operatingSystem": "iOS",
-             "applicationCategory": "HealthApplication", "url": SITE + PREFIX[lang], "publisher": {"@id": SITE + "#organization"}}]
+             "applicationCategory": "HealthApplication", "url": SITE + PREFIX[lang], "installUrl": STORE,
+             "publisher": {"@id": SITE + "#organization"}}]
 
 
 def crumbs_ld(lang, trail):
@@ -279,6 +287,7 @@ def build_home(lang, data):
     graph = [
         {"@type": "MobileApplication", "@id": SITE + "#app", "name": "Coutume", "description": d["desc"], "operatingSystem": "iOS",
          "applicationCategory": "HealthApplication", "inLanguage": lang, "url": SITE + path, "image": SITE + "assets/" + OG[lang],
+         "installUrl": STORE, "offers": {"@type": "Offer", "price": "0", "priceCurrency": "CAD"},
          "publisher": {"@id": SITE + "#organization"}, "isAccessibleForFree": True,
          "featureList": d["features"],
          "screenshot": [SITE + f"assets/screens/{lang}/{s}.webp" for s in ("progress", "quit", "today", "detail", "calendar")]},
@@ -300,7 +309,7 @@ def build_home(lang, data):
       <h1>{d["h1"]}</h1>
       <div>
         <p>{d["intro"]}</p>
-        <div class="get"><span class="store">{BH.APPLE}{d["store"]}</span><span class="soon">{d["platform"]}</span></div>
+        <div class="get"><a class="store" href="{STORE}">{BH.APPLE}{d["store"]}</a><span class="soon">{d["platform"]}</span></div>
       </div>
       {shot_fig(first[0], lang, pre)}
     </section>
@@ -575,6 +584,66 @@ def hub_body(lang, arts):
     return "".join(out)
 
 
+# ------------------------------------------------------------------ What's new: every version, newest first
+# A version: (number, date in each language, [(title, text)] or a sentence in each language). Add the newest first.
+NEWS_DATE = "2026-12-05"
+VERSIONS = [
+    dict(en=("First release — December 5, 2026", "Coutume arrives on the App Store, in English, French and Spanish."),
+         fr=("Première version — 5 décembre 2026", "Coutume arrive sur l’App Store, en français, en anglais et en espagnol."),
+         es=("Primera versión — 5 de diciembre de 2026", "Coutume llega a la App Store, en español, inglés y francés.")),
+]
+NEWS_T = {
+    "en": dict(title="What’s New in Coutume — Release Notes", h1="What’s new in Coutume",
+               desc="Release notes for Coutume, the free habit tracker for iPhone: every version, newest first.",
+               lede="Every version of Coutume, the free habit tracker for iPhone, newest first.",
+               updated="Last updated: December 5, 2026"),
+    "fr": dict(title="Nouveautés de Coutume — Notes de version", h1="Nouveautés de Coutume",
+               desc="Notes de version de Coutume, l’app iPhone gratuite pour suivre tes habitudes : chaque version, de la plus récente à la plus ancienne.",
+               lede="Chaque version de Coutume, l’app iPhone gratuite pour suivre tes habitudes, de la plus récente à la plus ancienne.",
+               updated="Dernière mise à jour&nbsp;: 5&nbsp;décembre&nbsp;2026"),
+    "es": dict(title="Novedades de Coutume — Notas de versión", h1="Novedades de Coutume",
+               desc="Notas de versión de Coutume, el registro de hábitos gratis para iPhone: cada versión, de la más reciente a la más antigua.",
+               lede="Cada versión de Coutume, el registro de hábitos gratis para iPhone, de la más reciente a la más antigua.",
+               updated="Última actualización: 5 de diciembre de 2026"),
+}
+
+
+def build_news(lang):
+    t = NEWS_T[lang]
+    path = NEWS[lang]
+    pre = depth_pre(path)
+    alts = dict(NEWS)
+    ld = {"@context": "https://schema.org", "@graph": [
+        {"@type": "WebPage", "@id": SITE + path, "url": SITE + path, "name": t["title"], "description": t["desc"], "inLanguage": lang,
+         "dateModified": NEWS_DATE, "isPartOf": {"@id": SITE + "#website"}, "about": {"@id": SITE + "#app"},
+         "publisher": {"@id": SITE + "#organization"}},
+        crumbs_ld(lang, [(NEWS_LABEL[lang], path)])] + site_nodes(lang)}
+    parts = []
+    for v in VERSIONS:
+        h2, body = v[lang]
+        if isinstance(body, str):
+            parts.append(f"      <h2>{h2}</h2>\n      <p>{body}</p>\n")
+        else:
+            items = "\n".join(f"        <li><strong>{a}.</strong> {b}</li>" for a, b in body)
+            parts.append(f"      <h2>{h2}</h2>\n      <ul>\n{items}\n      </ul>\n")
+    notes = "\n".join(parts)
+    out = head(lang, path, alts, t["title"], t["desc"], ld) + f'''  <main id="main">
+    <article class="legal">
+{breadcrumb(lang, path, [(NEWS_LABEL[lang], None)])}      <h1>{t["h1"]}</h1>
+      <p class="updated">{t["updated"]}</p>
+
+      <p class="lede">{t["lede"]}</p>
+
+{notes}    </article>
+  </main>
+
+{footer(lang, path, alts, current="news")}  <script src="{pre}assets/main.js" defer></script>
+</body>
+</html>
+'''
+    write(path, finish(lang, out))
+
+
 # ------------------------------------------------------------------ Hand-written pages: languages and alternates
 def patch_static():
     pages = {"support": {"en": "support/", "fr": "fr/assistance/", "es": "es/soporte/"},
@@ -587,6 +656,9 @@ def patch_static():
             links = "".join(f'  <link rel="alternate" hreflang="{l}" href="{SITE}{alts[l]}">\n' for l in LANGS)
             links += f'  <link rel="alternate" hreflang="x-default" href="{SITE}{alts["en"]}">\n'
             s = re.sub(r'(  <link rel="canonical"[^\n]*\n)', lambda m: m.group(1) + links, s, count=1)
+            if "apple-itunes-app" not in s:
+                s = s.replace('  <meta name="theme-color" content="#0a0a0b">\n',
+                              f'  <meta name="theme-color" content="#0a0a0b">\n  <meta name="apple-itunes-app" content="app-id={APP_ID}">\n', 1)
             s = re.sub(r'  <meta property="og:locale:alternate"[^\n]*\n', "", s)
             s = re.sub(r'(  <meta property="og:locale"[^\n]*\n)', lambda m: m.group(1) + "".join(
                 f'  <meta property="og:locale:alternate" content="{LOCALE[l]}">\n' for l in LANGS if l != lang), s, count=1)
@@ -631,7 +703,8 @@ def llms(arts):
     lines = ["## Pages", "",
              f"- [Home]({SITE}): features and frequently asked questions",
              f"- [Support]({SITE}support/): contact, Health access, steps that don't match, undoing a slip, widgets, archiving",
-             f"- [Privacy policy]({SITE}privacy/): what information the app handles"]
+             f"- [Privacy policy]({SITE}privacy/): what information the app handles",
+             f"- [What’s new]({SITE}{NEWS['en']}): release notes, every version"]
     for p in PAGES:
         lines.append(f'- [{p["en"]["crumb"]}]({SITE}{guide_path(p, "en")}): {p["en"]["guide"][0].lower() + p["en"]["guide"][1:]}')
     lines += ["", "## How-to articles", ""]
@@ -640,7 +713,8 @@ def llms(arts):
             lines.append(f'- [{arts[k]["en"]["h1"]}]({SITE}{article_path(arts[k], "en")})')
     for lang, title, home, sup, priv in (("fr", "Français", "Accueil", "Assistance", "Politique de confidentialité"),
                                          ("es", "Español", "Inicio", "Soporte", "Política de privacidad")):
-        lines += ["", f"## {title}", "", f"- [{home}]({SITE}{PREFIX[lang]})", f"- [{sup}]({SITE}{SUPPORT[lang]})", f"- [{priv}]({SITE}{PRIVACY[lang]})"]
+        lines += ["", f"## {title}", "", f"- [{home}]({SITE}{PREFIX[lang]})", f"- [{sup}]({SITE}{SUPPORT[lang]})", f"- [{priv}]({SITE}{PRIVACY[lang]})",
+                  f"- [{NEWS_LABEL[lang]}]({SITE}{NEWS[lang]})"]
         lines += [f'- [{guide_t(p, lang)["crumb"]}]({SITE}{guide_path(p, lang)})' for p in PAGES]
     open(os.path.join(ROOT, "llms.txt"), "w").write(s + "\n".join(lines) + "\n")
 
@@ -664,8 +738,10 @@ def main():
             for l in LANGS:
                 build_article(arts[k], l, arts)
                 n += 1
+    for l in LANGS:
+        build_news(l)
     patch_static()
-    groups = [{l: PREFIX[l] for l in LANGS}, SUPPORT, PRIVACY]
+    groups = [{l: PREFIX[l] for l in LANGS}, SUPPORT, PRIVACY, NEWS]
     groups += [{l: guide_path(p, l) for l in LANGS} for p in PAGES]
     groups += [{l: article_path(arts[k], l) for l in LANGS} for k in IDEAS_ORDER if k in arts]
     urls = sitemap(groups)

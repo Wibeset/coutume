@@ -34,7 +34,7 @@ No account, no sign-up, no ads. Your habits and what Coutume reads from Health a
 
 ## Download
 
-Coutume is coming soon to the App Store, for iPhone.
+[Download Coutume on the App Store](https://apps.apple.com/app/id6838871906), for iPhone.
 
 ---
 
@@ -50,7 +50,7 @@ Coutume est une app iPhone pour suivre tes habitudes : les bonnes à prendre, le
 - **Monte de niveau** : quinze niveaux, dix-huit jalons et un calendrier jour par jour.
 - **Tes habitudes restent à toi** : synchro iCloud, sans compte, sans pub, gratuite.
 
-[coutume.app/fr](https://coutume.app/fr/)
+[Télécharger dans l’App Store](https://apps.apple.com/app/id6838871906) · [coutume.app/fr](https://coutume.app/fr/)
 
 ---
 

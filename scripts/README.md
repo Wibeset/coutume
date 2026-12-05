@@ -60,16 +60,17 @@ l’app, avec des espaces insécables avant `? ! : ;` et dans les « guillemets 
 - **Prévisualiser** : ouvrir `index.html`, ou `python3 -m http.server` à la racine puis http://localhost:8000.
 - **Publier** : un push sur `main` déploie avec `.github/workflows/pages.yml`.
 
-## Avant le lancement
+## Après le lancement
 
 - **Icône** : la flamme (`assets/icon.svg`) est l’icône de l’app. Elle est dessinée deux fois, ici et dans
   `AppIcon` de `../coutume-ios` (avec ses variantes sombre et teintée) : changer les deux ensemble.
 - **Fonctionnalités** : le texte suppose une app gratuite, sans compte, la lecture seule de Santé (pas, exercice,
   pleine conscience, eau), la synchro iCloud, le joker hebdomadaire, 15 niveaux, 18 jalons et les widgets.
   Ajuster les pages, les guides, le JSON-LD, `llms.txt` et la politique de confidentialité si l’app diffère.
-- **App Store** : à la sortie, transformer la pastille « Coming soon to the App Store » / « Bientôt sur l’App Store »
-  (`<span class="store">`) en lien `<a class="store">` vers l’App Store, comme sur Reliure, ajouter un lien « App Store ↗ »
-  au pied de page, `apple-itunes-app` et `installUrl` dans le JSON-LD, et mettre à jour la phrase « arrive bientôt »
-  à la fin des guides. Ajouter alors une page Nouveautés (`/whats-new/`, `/fr/nouveautes/`) comme celle de Reliure.
+- **App Store** : Coutume est sortie le 5 décembre 2026 (`APP_ID` dans `build.py`). Le bouton de l’accueil, le lien
+  « App Store ↗ » du pied de page, `apple-itunes-app`, `installUrl` et l’`Offer` gratuite du JSON-LD et la phrase de fin
+  des guides en découlent.
+- **Nouveautés** : `/whats-new/`, `/fr/nouveautes/`, `/es/novedades/`, générées depuis `VERSIONS` dans `build.py`. À chaque
+  version, ajouter la nouvelle en tête, mettre à jour `NEWS_DATE` et les dates de `NEWS_T`, puis relancer.
 - **Pubs** : une liste « You may also like / Tu aimeras aussi » (Reliure, Arpente, Porcom, Dernier Verre), comme sur
   Reliure. Arpente et Dernier Verre y sont encore « coming soon / bientôt » ; à mettre à jour à leur sortie. Penser aussi à ajouter Coutume aux pubs de Reliure, d’Arpente, de Porcom et de Dernier Verre.
