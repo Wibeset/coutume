@@ -42,7 +42,8 @@ T = {
         apps=[("https://reliure.me/", "Reliure", "Your reading life, bound together", False),
               ("https://arpente.app/", "Arpente", "Every step tells a story", False),
               ("https://porcom.app/", "Porcom", "A tiny journal for everything you watch", False),
-              ("https://dernierverre.app/", "Dernier Verre", "One more, perfectly mixed", False)],
+              ("https://dernierverre.app/", "Dernier Verre", "One more, perfectly mixed", False),
+              ("https://lautrenuit.app/", "L’autre nuit", "Catch your dreams before they fade", True)],
         makers="From the same makers.",
         web=[("https://puuun.ch/", "Puuunch", "Time tracking and timesheets for small teams."),
              ("https://makearesu.me/", "Make a resume", "Make a resume in 5 minutes")],
@@ -70,7 +71,8 @@ T = {
         apps=[("https://reliure.me/fr/", "Reliure", "Toutes tes lectures, reliées", False),
               ("https://arpente.app/fr/", "Arpente", "Chaque pas raconte un parcours", False),
               ("https://porcom.app/fr/", "Porcom", "Un petit journal pour tout ce que tu regardes", False),
-              ("https://dernierverre.app/fr/", "Dernier Verre", "Un dernier, parfaitement dosé", False)],
+              ("https://dernierverre.app/fr/", "Dernier Verre", "Un dernier, parfaitement dosé", False),
+              ("https://lautrenuit.app/fr/", "L’autre nuit", "Garde tes rêves avant qu’ils s’effacent", True)],
         makers="Des mêmes créateurs.",
         web=[("https://puuun.ch/", "Puuunch", "Suivi du temps et feuilles de temps pour petites équipes."),
              ("https://makearesu.me/", "Make a resume", "Crée un CV en 5 minutes")],
@@ -150,7 +152,7 @@ def build(lang):
     apps = "\n".join(f'        <li><span class="name"><a href="{u}">{n}</a></span><p>{d}{" <span class=\"soon\">" + t["soon"] + "</span>" if soon else ""}</p></li>' for u, n, d, soon in t["apps"])
     web = "\n".join(f'        <li><span class="name"><a href="{u}">{n}</a></span><p>{d}</p></li>' for u, n, d in t["web"])
     nav = "\n".join(f'        <a href="{h}"{a}>{l}</a>' for h, l, a in t["nav"])
-    out.append(f'''    <!-- Friendly ads: the makers' other apps (Reliure, Arpente, Porcom, Dernier Verre), then Wibeset's web products. -->
+    out.append(f'''    <!-- Friendly ads: the makers' other apps (Reliure, Arpente, Porcom, Dernier Verre, L’autre nuit), then Wibeset's web products. -->
     <section>
       <h2>{t["like"]}</h2>
       <ul class="rows">

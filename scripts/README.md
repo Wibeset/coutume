@@ -72,5 +72,5 @@ l’app, avec des espaces insécables avant `? ! : ;` et dans les « guillemets 
   des guides en découlent.
 - **Nouveautés** : `/whats-new/`, `/fr/nouveautes/`, `/es/novedades/`, générées depuis `VERSIONS` dans `build.py`. À chaque
   version, ajouter la nouvelle en tête, mettre à jour `NEWS_DATE` et les dates de `NEWS_T`, puis relancer.
-- **Pubs** : une liste « You may also like / Tu aimeras aussi » (Reliure, Arpente, Porcom, Dernier Verre), comme sur
-  Reliure. Penser aussi à ajouter Coutume aux pubs de Reliure, d’Arpente, de Porcom et de Dernier Verre.
+- **Pubs** : une liste « You may also like / Tu aimeras aussi » (Reliure, Arpente, Porcom, Dernier Verre, L’autre nuit), comme sur
+  Reliure. L’autre nuit y est encore « coming soon / bientôt » ; à mettre à jour à sa sortie. Penser aussi à ajouter Coutume aux pubs de Reliure, d’Arpente, de Porcom et de Dernier Verre.

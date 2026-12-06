@@ -88,7 +88,8 @@ HOME_ES = dict(
     apps=[("https://reliure.me/", "Reliure", "Tu vida lectora, encuadernada", False),
           ("https://arpente.app/", "Arpente", "Cada paso cuenta una historia", False),
           ("https://porcom.app/", "Porcom", "Un pequeño diario de todo lo que ves", False),
-          ("https://dernierverre.app/", "Dernier Verre", "Uno más, perfectamente mezclado", False)],
+          ("https://dernierverre.app/", "Dernier Verre", "Uno más, perfectamente mezclado", False),
+          ("https://lautrenuit.app/es/", "L’autre nuit", "Guarda tus sueños antes de que se borren", True)],
     makers="De los mismos creadores.",
     web=[("https://puuun.ch/", "Puuunch", "Control de tiempo y hojas de horas para equipos pequeños."),
          ("https://makearesu.me/", "Make a resume", "Crea un currículum en 5 minutos")],
@@ -350,7 +351,7 @@ def build_home(lang, data):
 {guides}
       </ul>
     </section>
-    <!-- Friendly ads: the makers' other apps (Reliure, Arpente, Porcom, Dernier Verre), then Wibeset's web products. -->
+    <!-- Friendly ads: the makers' other apps (Reliure, Arpente, Porcom, Dernier Verre, L’autre nuit), then Wibeset's web products. -->
     <section>
       <h2>{d["like"]}</h2>
       <ul class="rows">
